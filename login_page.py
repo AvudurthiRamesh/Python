@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
 
-
+#declaring username and pwd as variables
 VALID_USERNAME = "admin"
 VALID_PASSWORD = "1234"
 
